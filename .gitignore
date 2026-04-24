@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Pytest
+.pytest_cache/
+reports/
+
+# Secrets
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.DS_Store
